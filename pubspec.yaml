@@ -1,0 +1,23 @@
+name: controle_financeiro
+description: App de Controle Financeiro
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  floor: ^1.4.0
+  sqflite: ^2.3.0
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  floor_generator: ^1.4.0
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
